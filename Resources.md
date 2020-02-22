@@ -3,6 +3,7 @@
 
 ### Practices:
 * [checkio](https://checkio.org/)
+* * intro of checkio: https://www.youtube.com/watch?v=gmhe1w6P8YE
 
 ### Journals
 
